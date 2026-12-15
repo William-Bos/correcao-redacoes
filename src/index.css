@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-serif: "Fraunces", Georgia, serif;
+  --color-tinta: #1d2a44;
+  --color-tinta-2: #2f4066;
+  --color-papel: #faf7f2;
+  --color-linha: #e7e1d6;
+  --color-caneta: #d9480f;
+  --color-caneta-claro: #fff1e8;
+  --color-ok: #2f7d4f;
+}
+
+body { @apply bg-papel text-tinta font-sans antialiased; }
+@utility btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-medium transition disabled:opacity-50 disabled:cursor-not-allowed; }
+@utility btn-primario { @apply btn bg-tinta text-white hover:bg-tinta-2; }
+@utility btn-caneta { @apply btn bg-caneta text-white hover:brightness-110; }
+@utility btn-leve { @apply btn border border-linha bg-white hover:bg-papel; }
+@utility campo { @apply w-full rounded-lg border border-linha bg-white px-3 py-2.5 text-sm outline-none focus:border-tinta-2 focus:ring-2 focus:ring-tinta/10; }
+@utility rotulo { @apply mb-1 block text-sm font-medium; }
+@utility cartao { @apply rounded-xl border border-linha bg-white; }

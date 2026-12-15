@@ -22,3 +22,5 @@ Vaga da Workana (15/12/2026, orçamento R$ 2.900–6.000): plataforma web de cor
 
 ## Registro
 - 15/12/2026: demo criada (aluno, corretor, notificações, PDF da devolutiva, prints em docs/prints).
+
+- 15/12/2026: README virou vitrine para clientes; a parte técnica (comandos, variáveis, estrutura, deploy) foi para `docs/TECNICO.md`.
